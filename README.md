@@ -1,36 +1,112 @@
-# Personal Portfolio Website in React
+# Personal Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A personal portfolio website built with **React** and **Bootstrap** to showcase projects, skills, and contact information in a clean and responsive layout.
 
-<img width="1266" alt="Screen Shot 2022-06-19 at 2 18 18 PM" src="https://user-images.githubusercontent.com/50160672/174933373-1ba6cadf-1c9a-48c3-aa58-984d0bd62d82.png">
+This project was originally created as a portfolio website and includes a frontend built with React plus a small Express/Nodemailer backend for handling contact form submissions.
 
-Built using:
+## Features
 
-- Front-end library: React
-- CSS framework: React-bootstrap
-- CSS animations library: Animate.css
+- Responsive personal portfolio layout
+- Smooth and modern UI built with Bootstrap
+- Project showcase section
+- Skills / about presentation
+- Contact form
+- Basic email sending backend with Express and Nodemailer
+- Simple animations for a more interactive experience
 
-In the /personal-portfolio, you can run:
+## Tech Stack
 
-### `npm start`
+### Frontend
+- React
+- Bootstrap
+- React-Bootstrap
+- Animate.css
+- React Router DOM
+- React Router Hash Link
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### Backend
+- Express
+- Nodemailer
+- CORS
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Project Structure
 
-### `npm test`
+```bash
+personal-portfolio/
+├── public/
+├── src/
+├── server.js
+├── package.json
+└── README.md
+Installation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Clone the repository:
 
-### `npm run build`
+git clone https://github.com/therewon/personal-portfolio.git
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Move into the project directory:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+cd personal-portfolio
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Install dependencies:
+
+npm install
+Run the Frontend
+npm start
+
+The app will run in development mode at:
+
+http://localhost:3000
+Build for Production
+npm run build
+
+This creates an optimized production build inside the build folder.
+
+Contact Form Backend
+
+This project also includes a small Express server for handling contact form submissions.
+
+To run the backend server:
+
+node server.js
+
+By default, the backend runs on:
+
+http://localhost:5000
+Environment / Email Setup
+
+Before using the contact form backend, make sure to configure your email credentials properly.
+
+Recommended approach:
+
+Store email credentials in environment variables
+
+Do not hardcode sensitive credentials in server.js
+
+Example variables:
+
+EMAIL_USER=your_email@gmail.com
+EMAIL_PASS=your_app_password
+Notes
+
+This project was originally built with Create React App
+
+The backend uses Nodemailer to send contact form messages
+
+If you plan to deploy this project, you may want to improve environment variable handling and backend security
+
+Possible Future Improvements
+
+Migrate from Create React App to Vite or Next.js
+
+Improve project section design
+
+Add dark mode
+
+Add form validation and toast notifications
+
+Deploy frontend and backend separately
+
+Use environment variables securely for email credentials
+
+Improve SEO and performance
